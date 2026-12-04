@@ -5,7 +5,7 @@ window.SHU_SIGNAL_DATA = {
   "timeline": {},
   "meta": {
     "source": "Feishu Bitable",
-    "generatedAt": "2026-12-04T05:04:38+08:00",
+    "generatedAt": "2026-12-04T18:46:54+08:00",
     "recordCount": 0
   }
 };
