@@ -1,11 +1,11 @@
 window.SHU_SIGNAL_DATA = {
-  "sampleDate": "2026-12-09",
+  "sampleDate": "2026-12-10",
   "dailySummary": "今日共采集0条高纯度情报，重点涉及。以下内容均来自飞书当日视图，点击标题可查看完整摘要和历史事件链。",
   "records": [],
   "timeline": {},
   "meta": {
     "source": "Feishu Bitable",
-    "generatedAt": "2026-12-09T13:35:14+08:00",
+    "generatedAt": "2026-12-10T17:26:44+08:00",
     "recordCount": 0
   }
 };
